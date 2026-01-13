@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Event Portal</title>
+    <style>
+        
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            max-width: 500px; 
+            margin: 40px auto; 
+            padding: 20px; 
+            line-height: 1.6;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+
+        
+        h2 { text-align: center; color: #2c3e50; }
+
+        
+        video { border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        audio { height: 35px; margin: 10px 0 20px 0; width: 100%; }
+
+        input, select, button { 
+            width: 100%; 
+            padding: 12px;
+            margin: 8px 0; 
+            display: inline-block;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box; 
+            font-size: 14px;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+        }
+
+        .row { 
+            display: flex; 
+            justify-content: space-around;
+            background: #fff;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #eee;
+            margin: 10px 0;
+        }
+        
+        label { cursor: pointer; font-size: 14px; }
+        input[type="radio"], input[type="checkbox"] { width: auto; margin-right: 8px; }
+
+        button { 
+            background-color: #3498db; 
+            color: white; 
+            border: none; 
+            font-weight: bold; 
+            cursor: pointer; 
+            transition: background 0.3s ease;
+            margin-top: 15px;
+        }
+
+        button:hover { background-color: #2980b9; }
+
+        input:invalid:not(:placeholder-shown) { border-color: #e74c3c; }
+    </style>
+</head>
+<body>
+
+    <h2>Tech Event 2024</h2>
+   
+    <video controls poster="https://via.placeholder.com/600x300/2c3e50/ffffff?text=Play+Teaser">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4">
+    </video>
+    <audio controls><source src="https://www.w3schools.com/html/horse.mp3"></audio>
+
+    <form action="#" method="POST">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="tel" placeholder="Phone (123-456-7890)" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+        
+        <div class="row">
+            <label><input type="radio" name="t" required> Standard</label>
+            <label><input type="radio" name="t"> VIP</label>
+        </div>
+
+        <select>
+            <option value="" disabled selected>Select Track</option>
+            <option>Web Development</option>
+            <option>AI & ML</option>
+        </select>
+
+        <div style="margin: 10px 0;">
+            <label><input type="checkbox"> Include Lunch Buffet</label>
+        </div>
+        
+        <button type="submit">Complete Registration</button>
+    </form>
+
+</body>
+</html>
